@@ -1,0 +1,5 @@
+module(
+    name = "subrepo",
+)
+
+bazel_dep(name = "rules_python", version = "1.3.0")

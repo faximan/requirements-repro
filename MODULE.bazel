@@ -1,0 +1,9 @@
+module(
+    name = "parent",
+)
+
+bazel_dep(name = "subrepo", repo_name = "subrepo")
+local_path_override(
+    module_name = "subrepo",
+    path = "./subrepo/",
+)
